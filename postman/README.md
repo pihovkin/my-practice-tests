@@ -10,7 +10,7 @@
 | Get user 1 | GET /users/1 | статус 200, `id = 1`, `email` містить `@` |
 | Get posts of user (variable) | GET /posts?userId={{userId}} | 10 постів, усі `userId` дорівнюють змінній з попереднього запиту |
 | Get post | GET /posts/1 | статус 200, поля відповіді |
-| Get missing post | GET /posts/99999 | негативний кейс: статус 404 |
+| Get missing post | GET /posts/99999 | негативний кейс: статус 404, тіло `{}`, немає поля `id` |
 | Get user | GET /users/{{userId}} | статус 200 |
 | Get posts of user | GET /posts?userId={{userId}} | статус 200 |
 | Create post | POST /posts | статус 201, тіло відповіді містить надіслані дані |
@@ -33,7 +33,7 @@ npx newman run postman-collection.json
 
 ## Що це показує
 
-- перевірка статус-кодів і негативний кейс (404)
+- перевірка статус-кодів і негативний кейс (404: статус, тіло і відсутність поля `id`)
 - перевірка полів JSON-відповіді
 - перевірка колекції даних (forEach по масиву)
 - звʼязування запитів через змінні колекції

@@ -51,7 +51,12 @@
           "script": {
             "type": "text/javascript",
             "exec": [
-              "pm.test(\"Status code is 404\", function () {\r\n    pm.response.to.have.status(404);\r\n});\r\n\r\npm.test(\"Body is empty object\", function () {\r\n    const data = pm.response.json();\r\n    pm.expect(data).to.eql({});\r\n});"
+              "pm.test(\"Status code is 404\", function () {\r\n    pm.response.to.have.status(404);\r\n});\r\n\r\npm.test(\"Body is empty object\", function () {\r\n    const data = pm.response.json();\r\n    pm.expect(data).to.eql({});\r\n});",
+              "",
+              "pm.test(\"Response has no id field\", function () {",
+              "    const data = pm.response.json();",
+              "    pm.expect(data).to.not.have.property(\"id\");",
+              "});"
             ]
           }
         }
