@@ -1,8 +1,8 @@
 ![API tests](https://github.com/pihovkin/my-practice-tests/actions/workflows/newman.yml/badge.svg)
 
-# Playwright Practice Tests
+# QA Practice: Playwright UI + Postman API tests
 
-Personal QA automation practice project built with **Playwright + TypeScript**.
+Personal QA practice project: UI tests in Playwright + TypeScript, API tests in Postman, CI on GitHub Actions.
 
 ![CI](https://github.com/pihovkin/my-practice-tests/actions/workflows/playwright.yml/badge.svg)
 
