@@ -1,3 +1,5 @@
+![API tests](https://github.com/pihovkin/my-practice-tests/actions/workflows/newman.yml/badge.svg)
+
 # Playwright Practice Tests
 
 Personal QA automation practice project built with **Playwright + TypeScript**.
